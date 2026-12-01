@@ -1,5 +1,3 @@
-## Scene 2 — What the Shop Could Actually Support
-
 The loft was eleven meters long and five wide. I had cleared about a third of it, enough for a workbench, a salvaged terminal, and several shelves of parts I had sorted by condition and possible use. The rest still belonged to the shop. I wasn't going to turn the entire space into a laboratory before I had a reason to.
 
 I sat at the terminal and brought up the inventory.
