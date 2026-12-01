@@ -44,15 +44,15 @@ It wasn't a replacement for medical judgment. It was an attempt to make one part
 
 Milo joined the discussion.
 
-"The positioning system is the more manageable part," it said. "A gantry and controlled movement along fixed axes are within ordinary mechanical engineering. We would need to check the available components and their tolerances, but there's nothing inherently unusual about that."
+"The positioning system is the easy half," it said. "A gantry moving along fixed axes is ordinary mechanical engineering. We'd still need to check the components and their tolerances, but nothing about it should surprise us."
 
 "And the imaging equipment?" I asked.
 
-"Less certain. The transducer array and acquisition electronics need more investigation. We shouldn't assume that commercially available components will work together without modification."
+"Less certain, and more interesting. The transducer array and acquisition electronics need real investigation. We shouldn't assume off-the-shelf components will work together without modification."
 
 "Can we build a prototype with what we can source?"
 
-"Possibly. I would need to check suppliers and compatibility before giving you a reliable estimate."
+"Possibly. I'd rather check suppliers and compatibility first than give you an estimate I'd have to retract."
 
 That was a better answer than an enthusiastic promise.
 
